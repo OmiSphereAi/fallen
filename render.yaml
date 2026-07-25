@@ -1,0 +1,15 @@
+# Render Blueprint — Static Site for Fallen Realms
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: fallen-realms
+    runtime: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=300
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

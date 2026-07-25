@@ -1,0 +1,20 @@
+{
+  "name": "fallen-realms",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Fallen Realms - browser-based 2D top-down pixel strategy. Rebuild civilization from a lone survivor.",
+  "scripts": {
+    "dev": "vite",
+    "build": "node ./node_modules/typescript/bin/tsc && node ./node_modules/vite/bin/vite.js build",
+    "preview": "node ./node_modules/vite/bin/vite.js preview",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit"
+  },
+  "dependencies": {
+    "pixi.js": "^8.9.1"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}
